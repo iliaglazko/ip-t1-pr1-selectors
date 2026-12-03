@@ -1,0 +1,53 @@
+div {
+    width: 700px;
+    padding: 50px;
+}
+
+ol>li {
+    margin: 30px 0;
+}
+
+ol>li:nth-child(1) {
+    font-weight: 700;
+    font-size: 2em;
+}
+
+ol>li:nth-child(2) {
+    font-style:oblique;
+}
+
+ol>li:nth-child(3) {
+    line-height: 2em;
+}
+
+ol>li:nth-child(4) {
+    letter-spacing: 7px;
+}
+
+ol>li:nth-child(5) {
+    font-family: monospace;
+}
+
+ol>li:nth-child(6) {
+    text-align: right;
+}
+
+#crossed {
+    text-decoration: line-through;
+}
+
+#upper {
+    text-decoration: overline;
+}
+
+#lower {
+    text-decoration: underline;
+}
+
+ol>li:nth-child(8) {
+    text-transform: uppercase;
+}
+
+ul {
+    list-style-type: square;
+}
